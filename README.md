@@ -1,5 +1,12 @@
 # AI Search Visibility
 
+> **This repo has moved.** The plugin now lives in [`plugins/ai-search/`](https://github.com/blixxurd/fidget-plugins/tree/main/plugins/ai-search) of [blixxurd/fidget-plugins](https://github.com/blixxurd/fidget-plugins), with its full history, and this repo is archived. Install it from fidget.io:
+>
+> ```
+> /plugin marketplace add https://fidget.io/marketplace.json
+> /plugin install ai-search@fidget
+> ```
+
 A cited reference on **how AI crawlers, AI search features and AI assistants find, use and cite
 websites, and how a site controls that** — research, a synthesized master guide, and config,
 markup and script samples. Durable context for humans **and** AI agents.
